@@ -21,8 +21,9 @@ eda_data/
 *.zip
 *.tar.gz
 
-# Allow clean harmonized project dataset and raw uncleaned multi-year data
+# Allow clean analytical CSV, compressed 5-year raw archive, and trained model artifacts
 !clean_data/
 !clean_data/**
 !raw_data/
-!raw_data/**
+!raw_data/*.csv.gz
+raw_data/*.csv
